@@ -88,7 +88,7 @@ def find_corner():
 start_node = find_corner()
 
 # Spiral!
-# THIS IS TERRIBLE; Look at this comment. So fucking proud of himself for coming up with a "genius" idea. SPOILER: IT WASN'T. ABSOLUTE DOGSHIT APPROACH
+# THIS IS TERRIBLE; Look at this comment. So fucking proud of himself for coming up with a "genius" idea. SPOILER: IT WASN'T.
 # ROW BY ROW IS MUCH SIMPLER..
 node = start_node
 pos_x = 0
